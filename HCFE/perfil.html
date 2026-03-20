@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuario - Ice Hockey CR</title>
+    <link href="Content/bootstrap.css" rel="stylesheet" />
+    <link href="Content/site.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        .profile-nav-link {
+            color: var(--font-color);
+            border-radius: 12px;
+            padding: 12px 15px;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s;
+            text-decoration: none;
+            margin-bottom: 5px;
+        }
+        .profile-nav-link i {
+            width: 25px;
+            margin-right: 10px;
+            font-size: 1.1rem;
+            opacity: 0.7;
+        }
+        .profile-nav-link:hover, .profile-nav-link.active {
+            background-color: var(--primary-color);
+            color: var(--accent-color);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .profile-nav-link.active i {
+            opacity: 1;
+        }
+        .profile-nav-link.text-danger:hover {
+            background-color: #fff5f5;
+            color: #dc3545;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ICE HOCKEY CR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="clases.html">Clases</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="draft.html">Draft</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipos.html">Equipos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cronograma.html">Cronograma</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tabla.html">Tabla</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="eventos.html">Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mantenimiento.html">Administradores</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a class="btn btn-outline-dark rounded-pill px-4" href="index.html">Cerrar Sesión</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Sidebar Navigation (Profile Sections from Flow Chart) -->
+                <div class="col-lg-3">
+                    <div class="card border-0 shadow-sm p-3 rounded-4">
+                        <div class="text-center py-4">
+                            <img src="https://ui-avatars.com/api/?name=Silvia+Chaves&background=1d1d1f&color=fff&size=100" class="rounded-circle shadow-sm mb-3" alt="Avatar">
+                            <h5 class="fw-bold mb-0">Silvia Chaves</h5>
+                            <p class="small text-muted mb-0">silvia.chaves@hockey.com</p>
+                        </div>
+                        <hr class="mx-3 opacity-10">
+                        <nav class="nav flex-column">
+                            <a class="profile-nav-link active" href="#"><i class="fa fa-user-circle"></i> Mi Perfil</a>
+                            <a class="profile-nav-link" href="#"><i class="fa fa-graduation-cap"></i> Mis Clases</a>
+                            <a class="profile-nav-link" href="#"><i class="fa fa-shopping-basket"></i> Mis Alquileres</a>
+                            <a class="profile-nav-link" href="#"><i class="fa fa-ticket"></i> Mis Entradas</a>
+                            <a class="profile-nav-link" href="cambiar_password.html"><i class="fa fa-lock"></i> Cambiar Password</a>
+                            <hr class="mx-3 opacity-10">
+                            <a class="profile-nav-link text-danger" href="index.html"><i class="fa fa-sign-out"></i> Cerrar Sesión</a>
+                        </nav>
+                    </div>
+                </div>
+
+                <!-- Main Content Area -->
+                <div class="col-lg-9">
+                    <!-- Resumen / Mi Perfil -->
+                    <div class="card border-0 shadow-sm p-4 rounded-4 mb-4">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h4 class="fw-bold mb-0">Información del Perfil</h4>
+                            <button class="btn btn-sm btn-outline-primary rounded-pill px-3">Editar</button>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="small text-muted d-block">Nombre Completo</label>
+                                <p class="fw-bold">Silvia Chaves</p>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="small text-muted d-block">Número de Socio</label>
+                                <p class="fw-bold">#5603</p>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="small text-muted d-block">Nivel de Juego</label>
+                                <p class="fw-bold"><span class="badge bg-primary rounded-pill">Intermedio</span></p>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="small text-muted d-block">Equipo Actual</label>
+                                <p class="fw-bold">Jaguars</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sección: Mis Clases -->
+                    <div class="card border-0 shadow-sm p-4 rounded-4 mb-4">
+                        <h5 class="fw-bold mb-4">Mis Clases Inscritas</h5>
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Clase</th>
+                                        <th>Instructor</th>
+                                        <th>Horario</th>
+                                        <th>Estado</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-bold">Perfeccionamiento Técnico</td>
+                                        <td>Coach Dustin</td>
+                                        <td>Jueves 18:30</td>
+                                        <td><span class="badge bg-success rounded-pill">Activa</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Táctica de Juego</td>
+                                        <td>Coach Luis Diego</td>
+                                        <td>Sábado 20:30</td>
+                                        <td><span class="badge bg-success rounded-pill">Activa</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Sección: Mis Alquileres -->
+                    <div class="card border-0 shadow-sm p-4 rounded-4 mb-4">
+                        <h5 class="fw-bold mb-4">Mis Alquileres de Equipo</h5>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="p-3 border rounded-3 d-flex align-items-center">
+                                    <div class="bg-light p-3 rounded-3 me-3">
+                                        <i class="fa fa-shield fa-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="fw-bold mb-0">Kit Completo de Protección</h6>
+                                        <p class="small text-muted mb-0">Devolución: 15 Mayo</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="p-3 border rounded-3 d-flex align-items-center">
+                                    <div class="bg-light p-3 rounded-3 me-3">
+                                        <i class="fa fa-gavel fa-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="fw-bold mb-0">Patines 4.5</h6>
+                                        <p class="small text-muted mb-0">Devolución: 15 Mayo</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sección: Mis Entradas -->
+                    <div class="card border-0 shadow-sm p-4 rounded-4">
+                        <h5 class="fw-bold mb-4">Mis Entradas / Tickets</h5>
+                        <div class="alert alert-light border-start border-primary border-4 p-3 mb-3">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="fw-bold mb-1">Campeonato Interno</h6>
+                                    <p class="small text-muted mb-0">Sector A - Asiento 12</p>
+                                </div>
+                                <button class="btn btn-sm btn-dark rounded-pill">Ver QR</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="hcr-footer mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 mb-4">
+                    <h5>Ice Hockey CR</h5>
+                    <p class="small text-muted">Llevando la pasión del hockey sobre hielo a Costa Rica desde el Castillo Country Club.</p>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Social</h5>
+                    <a href="#" class="hcr-link"><i class="fa fa-facebook me-2"></i> Facebook</a>
+                    <a href="#" class="hcr-link"><i class="fa fa-instagram me-2"></i> Instagram</a>
+                    <a href="#" class="hcr-link"><i class="fa fa-youtube-play me-2"></i> YouTube</a>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Lugar</h5>
+                    <p class="small text-muted">Pista de hielo, Castillo Country Club. San Rafael, Heredia, Costa Rica.</p>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Contacto</h5>
+                    <a href="https://wa.me/50661000887" class="hcr-link"><i class="fa fa-whatsapp me-2"></i> WhatsApp</a>
+                    <p class="small text-muted mt-2">Jueves y Sábados <br> Niños 6:30pm | Adultos 8:30pm</p>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-4 border-top">
+                <p class="small text-muted">&copy; 2025 Ice Hockey Costa Rica. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Scripts/jquery-3.7.0.min.js"></script>
+    <script src="Scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>

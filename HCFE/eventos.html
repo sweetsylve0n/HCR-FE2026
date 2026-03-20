@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos - Ice Hockey CR</title>
+    <link href="Content/bootstrap.css" rel="stylesheet" />
+    <link href="Content/site.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ICE HOCKEY CR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="clases.html">Clases</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="draft.html">Draft</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipos.html">Equipos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cronograma.html">Cronograma</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tabla.html">Tabla</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="eventos.html">Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mantenimiento.html">Administradores</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a class="btn btn-primary" href="login.html">Iniciar Sesión</a>
+                    <a class="btn btn-outline-dark rounded-pill px-3" href="registrarse.html">Registrarse</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-5">
+                <h2 class="fw-bold">Próximos Eventos</h2>
+                <p class="text-muted">Consulta las fechas de torneos, partidos y clases especiales</p>
+            </div>
+
+            <div id="calendar" class="shadow-sm"></div>
+        </div>
+    </main>
+
+    <footer class="hcr-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 mb-4">
+                    <h5>Ice Hockey CR</h5>
+                    <p class="small text-muted">Llevando la pasión del hockey sobre hielo a Costa Rica desde el Castillo Country Club.</p>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Social</h5>
+                    <a href="#" class="hcr-link"><i class="fa fa-facebook me-2"></i> Facebook</a>
+                    <a href="#" class="hcr-link"><i class="fa fa-instagram me-2"></i> Instagram</a>
+                    <a href="#" class="hcr-link"><i class="fa fa-youtube-play me-2"></i> YouTube</a>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Lugar</h5>
+                    <p class="small text-muted">Pista de hielo, Castillo Country Club. San Rafael, Heredia, Costa Rica.</p>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Contacto</h5>
+                    <a href="https://wa.me/50661453781" class="hcr-link"><i class="fa fa-whatsapp me-2"></i> WhatsApp</a>
+                    <p class="small text-muted mt-2">Jueves y Sábados <br> Niños 6:30pm | Adultos 8:30pm</p>
+                </div>
+            </div>
+            <div class="text-center mt-5 pt-4 border-top">
+                <p class="small text-muted">&copy; 2025 Ice Hockey Costa Rica. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Scripts/jquery-3.7.0.min.js"></script>
+    <script src="Scripts/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var calendarEl = document.getElementById('calendar');
+            var calendar = new FullCalendar.Calendar(calendarEl, {
+                locale: 'es',
+                initialView: 'dayGridMonth',
+                height: 'auto',
+                headerToolbar: {
+                    left: 'prev,next today',
+                    center: 'title',
+                    right: 'dayGridMonth,listWeek'
+                },
+                events: [
+                    {
+                        title: 'Torneo Apertura - ₡5,000',
+                        start: '2024-04-15T18:30:00',
+                        color: '#dc3545'
+                    },
+                    {
+                        title: 'Partido Amistoso - ₡2,000',
+                        start: '2024-04-20T20:30:00',
+                        color: '#007bff'
+                    },
+                    {
+                        title: 'Clase Especial - ₡3,000',
+                        start: '2024-04-25T19:00:00',
+                        color: '#28a745'
+                    }
+                ]
+            });
+            calendar.render();
+        });
+    </script>
+</body>
+</html>
