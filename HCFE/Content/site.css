@@ -29,16 +29,16 @@ body {
 .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 40px; /* Increased side padding to 40px as base */
 }
 
 /* --- HEADER / NAVBAR --- */
 .navbar {
-    background: rgba(255, 255, 255, 0.9) !important; /* Lighter navbar as requested */
+    background: rgba(255, 255, 255, 0.9) !important; 
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
     border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-    padding: 12px 0;
+    padding: 10px 0; /* Reduced padding slightly */
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -46,16 +46,16 @@ body {
 
 .navbar-brand {
     font-weight: 700;
-    font-size: 1.25rem;
+    font-size: 1.4rem; /* Increased from 1.25rem */
     color: var(--font-color) !important;
     letter-spacing: -0.5px;
 }
 
 .nav-link {
     color: var(--text-color) !important;
-    font-size: 0.95rem;
+    font-size: 1.1rem; /* Increased from 0.95rem */
     font-weight: 500;
-    margin: 0 8px;
+    margin: 0 10px;
     transition: all 0.3s ease;
 }
 
@@ -118,7 +118,7 @@ main {
 
 /* --- HERO SECTION --- */
 .hero-area {
-    padding: 80px 0;
+    padding: 30px 0; /* Reduced from 80px */
     display: flex;
     align-items: center;
     background: #ffffff;
@@ -138,7 +138,7 @@ main {
 }
 
 .hero-text h1 {
-    font-size: 4rem;
+    font-size: 3rem; /* Reduced from 4rem for consistency */
     font-weight: 700;
     line-height: 1.1;
     margin-bottom: 20px;
@@ -146,7 +146,7 @@ main {
 }
 
 .hero-text p {
-    font-size: 1.2rem;
+    font-size: 1.1rem; /* Slightly smaller consistent size */
     color: var(--text-color);
     margin-bottom: 30px;
 }
@@ -164,16 +164,36 @@ main {
 
 /* --- SECTIONS --- */
 .section-padding {
-    padding: 100px 0;
+    padding: 40px 0; /* Reduced from 100px */
 }
 
 .section-title {
     text-align: center;
-    margin-bottom: 60px;
+    margin-bottom: 40px; /* Reduced from 60px */
 }
 
 .section-title h2 {
-    font-size: 2.5rem;
+    font-size: 2.2rem; /* Consistent size */
+    font-weight: 700;
+}
+
+p {
+    font-size: 1rem; /* Standard paragraph size */
+    color: var(--text-color);
+}
+
+h3 {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+h5 {
+    font-size: 1.25rem;
     font-weight: 700;
 }
 
